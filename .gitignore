@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# AI models
+trained_models/
+models/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+
+# Datasets
+dataset/
+Images/
+knowledge_base/
+
+# Streamlit cache
+.streamlit/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
